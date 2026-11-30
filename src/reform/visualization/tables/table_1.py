@@ -1,4 +1,4 @@
-"""Table A1: characteristics of convicted persons by expulsion order and period,
+"""Table 1: characteristics of convicted persons by expulsion order and period,
 as a LaTeX ``tabular`` (caption and notes are set in the paper)."""
 
 from __future__ import annotations
@@ -61,8 +61,8 @@ def _row(cells: List[str]) -> str:
 
 
 def main() -> None:
-    """Write ``table_a1.tex`` from ``table_a1.csv``."""
-    data = pd.read_csv(PATHS.tables / "table_a1.csv").set_index(
+    """Write ``table_1.tex`` from ``table_1.csv``."""
+    data = pd.read_csv(PATHS.tables / "table_1.csv").set_index(
         ["variable", "expulsion"]
     )
     pre, post = PERIODS
@@ -97,4 +97,4 @@ def main() -> None:
         lines.append(_row(cells))
     lines += [r"\bottomrule", r"\end{tabular}", ""]
 
-    (PATHS.tables / "table_a1.tex").write_text("\n".join(lines))
+    (PATHS.tables / "table_1.tex").write_text("\n".join(lines))

@@ -20,7 +20,7 @@ from reform.analysis.figures import (
     figure_6,
     figure_a1,
 )
-from reform.analysis.tables import table_a1
+from reform.analysis.tables import table_1
 
 MODULES = [
     figure_1,
@@ -30,7 +30,7 @@ MODULES = [
     figure_5,
     figure_6,
     figure_a1,
-    table_a1,
+    table_1,
 ]
 
 

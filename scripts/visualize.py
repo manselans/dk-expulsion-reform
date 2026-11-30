@@ -18,7 +18,7 @@ from reform.visualization.figures import (
     figure_6,
     figure_a1,
 )
-from reform.visualization.tables import table_a1
+from reform.visualization.tables import table_1
 
 MODULES = [
     figure_1,
@@ -28,7 +28,7 @@ MODULES = [
     figure_5,
     figure_6,
     figure_a1,
-    table_a1,
+    table_1,
 ]
 
 

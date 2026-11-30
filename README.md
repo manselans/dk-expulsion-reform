@@ -68,7 +68,7 @@ scripts/           entry points
 | `figure_5` | Share of convictions with an order, by group |
 | `figure_6` | Presence in Denmark around the order |
 | `figure_a1` | As `figure_5`, MENAPT citizens only |
-| `table_a1` | Characteristics of the convicted, by order and period |
+| `table_1` | Characteristics of the convicted, by order and period |
 
 ## License
 

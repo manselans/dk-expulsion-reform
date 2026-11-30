@@ -1,9 +1,9 @@
-"""Table A1: characteristics of convicted persons by expulsion order and period.
+"""Table 1: characteristics of convicted persons by expulsion order and period.
 
 Means before and after the reform for convictions with and without an order,
 with Welch's t-test of equal means across periods.
 
-Output: ``table_a1.csv`` with, per variable and order status, the mean and
+Output: ``table_1.csv`` with, per variable and order status, the mean and
 number of observations in each period and the p-value.
 """
 
@@ -67,4 +67,4 @@ def main(sample: pd.DataFrame) -> None:
         for variable in VARIABLES
     }
     table = pd.DataFrame(rows).T.rename_axis(["variable", "expulsion"])
-    save(table, "table_a1", directory=PATHS.tables)
+    save(table, "table_1", directory=PATHS.tables)
