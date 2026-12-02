@@ -27,8 +27,9 @@ BINARY: List[str] = ["has_children", "employed", "priors"]
 def _values(sample: pd.DataFrame, indicator: str) -> pd.Series:
     """Indicator values as strings ("True"/"False" for binary indicators)."""
     col = sample[indicator]
-    values = col.map({True: "True", False: "False"}) if indicator in BINARY else col
-    return values.astype(object).rename("value")
+    if indicator in BINARY:
+        col = col.astype("boolean").map({True: "True", False: "False"})
+    return col.astype(object).rename("value")
 
 
 def risks(sample: pd.DataFrame) -> pd.DataFrame:
